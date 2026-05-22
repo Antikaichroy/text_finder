@@ -1,0 +1,23 @@
+# final_report/.gitignore
+# This folder publishes only the Text Finder app: its README and the
+# Python scripts needed to run it. Everything else stays local.
+#
+# The Python scripts (finder.py, models.py, prep_data.py, streamlit_app.py)
+# are already kept by the repo-root .gitignore rule "!*.py".
+
+# Re-include this folder's README — the repo-root .gitignore keeps only the
+# top-level README.md, so it must be un-ignored explicitly here.
+!README.md
+
+# Not part of the Text Finder app (belongs to the report-generation task).
+generate_final_report.py
+
+# Local-only assets: report PDFs, the generated report, the cover image and
+# the exploratory notebook. These are already ignored by the repo root but
+# are listed here to make the intent explicit.
+*.pdf
+*.docx
+*.png
+*.ipynb
+*.md
+!README.md

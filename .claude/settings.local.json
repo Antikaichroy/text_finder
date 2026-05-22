@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(python -c \"import docx, PIL; from PIL import Image; im=Image.open\\(r'D:\\\\practice\\\\Project-4-MOL-IT\\\\SLM-Finetune\\\\final_report\\\\cover-coding-agent.png'\\); print\\('docx', docx.__version__\\); print\\('cover size', im.size\\)\")"
-    ]
-  }
-}

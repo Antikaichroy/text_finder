@@ -21,3 +21,7 @@ generate_final_report.py
 *.ipynb
 *.md
 !README.md
+
+# Python bytecode cache.
+__pycache__/
+*.py[cod]
